@@ -4,3 +4,5 @@ Após conversarmos sobre o projeto, decidimos que iremos criar um software para 
 link do canva: https://www.canva.com/design/DAEpKbS4TBw/share/preview?token=z10O0BhMPZpKwPH_ZIBW9w&role=EDITOR&utm_content=DAEpKbS4TBw&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton
 
 link do diagrama: https://drive.google.com/file/d/1Myx0vyUy7fBLfl9ZPZYzC-Hjwuo9Ey5X/view?usp=sharing
+
+link diagrama de uso: https://drive.google.com/file/d/1RLRoOna-Ds-HJ27juvxMdeaZU3_6_LuR/view?usp=sharing
