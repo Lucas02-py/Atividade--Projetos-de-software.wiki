@@ -6,3 +6,5 @@ link do canva: https://www.canva.com/design/DAEpKbS4TBw/share/preview?token=z10O
 link do diagrama: https://drive.google.com/file/d/1Myx0vyUy7fBLfl9ZPZYzC-Hjwuo9Ey5X/view?usp=sharing
 
 link diagrama de uso: https://drive.google.com/file/d/1RLRoOna-Ds-HJ27juvxMdeaZU3_6_LuR/view?usp=sharing
+
+link diagrama sequencial: https://drive.google.com/file/d/1M3Fhfcn6RyzbHbzEMsUWEgYlFnKyZSPf/view?usp=sharing
