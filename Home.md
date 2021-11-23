@@ -8,3 +8,7 @@ link do diagrama: https://drive.google.com/file/d/1Myx0vyUy7fBLfl9ZPZYzC-Hjwuo9E
 link diagrama de uso: https://drive.google.com/file/d/1RLRoOna-Ds-HJ27juvxMdeaZU3_6_LuR/view?usp=sharing
 
 link diagrama sequencial: https://drive.google.com/file/d/1M3Fhfcn6RyzbHbzEMsUWEgYlFnKyZSPf/view?usp=sharing
+
+Link diagrama de classe de projeto: https://drive.google.com/file/d/14d6wBzt4YsrTcp0CrDPenXjfedAn6QcZ/view?usp=sharing
+
+Link diagrama de sequência detalhado: https://drive.google.com/file/d/1YurLHcI-WJO-orPUDPCwyaDwdksoETBG/view?usp=sharing
